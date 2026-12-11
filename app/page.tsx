@@ -9,7 +9,7 @@ export default function Home() {
       <Projects />
       <Before />
       <footer className="max-w-2xl mx-auto mt-40 pb-20 text-gray-400 text-xl max-md:text-lg">
-        you have excellent scrolling stamina.                  
+        super boring i know                  
       </footer>
     </main>
   );
